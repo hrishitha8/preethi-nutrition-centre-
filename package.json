@@ -1,0 +1,12 @@
+{
+  "name": "preethi-nutrition-center-workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix preethi-nutrition-center start",
+    "dev": "npm --prefix preethi-nutrition-center run dev"
+  },
+  "dependencies": {
+    "firebase": "^12.15.0",
+    "pg": "^8.22.0"
+  }
+}
